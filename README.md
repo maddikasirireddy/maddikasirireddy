@@ -59,19 +59,21 @@ I believe in learning by building, experimenting and continuously challenging my
 - Selected in the Smart India Hackathon Internal Round
 - Selected for the next round of Flipkart GRiD 8.0
 
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=maddikasirireddy&theme=github_dark&hide_border=true&show_icons=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=maddikasirireddy&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=maddikasirireddy&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=maddikasirireddy&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=maddikasirireddy&theme=github_dark&hide_border=true&layout=compact" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maddikasirireddy&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
+
 
 ## 🌐 Connect With Me
 
